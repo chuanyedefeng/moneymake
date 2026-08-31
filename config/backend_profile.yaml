@@ -1,0 +1,68 @@
+# 后端开发者接单画像：类目、关键词、工时、预算门槛。
+# 工时是「一个人从对接需求到可上线」的粗估，用于 ROI，不是报价单。
+
+hourly_rate: 200
+commission_bid: 0.10
+commission_contest: 0.20
+
+industries:
+  小程序/公众号:
+    keywords: [小程序, 公众号, 微信开发, 订阅号, uniapp, uni-app]
+    typical_budget: [1500, 30000]
+    hours: [24, 160]
+    difficulty: 中
+    note: 量最大、模板化严重、低价卷。真需求通常要支付/分销/多角色。
+
+  网站/后台:
+    keywords: [网站, 官网, 后台, 管理系统, CMS, 企业站, 门户]
+    typical_budget: [3000, 50000]
+    hours: [16, 200]
+    difficulty: 中
+    note: 企业官网水分大；带后台+权限+内容审核的更像真活。
+
+  APP:
+    keywords: [APP, app开发, 安卓, iOS, 鸿蒙, 跨端]
+    typical_budget: [8000, 150000]
+    hours: [80, 400]
+    difficulty: 高
+    note: 「做个美团」是经典伪需求。预算低于 2 万且要双端+后台，基本不可做。
+
+  业务系统/ERP/CRM:
+    keywords: [ERP, CRM, OA, WMS, MES, 进销存, 工单, 审批流]
+    typical_budget: [20000, 300000]
+    hours: [120, 800]
+    difficulty: 高
+    note: 客单价高，需求极易膨胀。适合拆 MVP、分阶段交付。
+
+  接口/数据/自动化:
+    keywords: [接口对接, API, 爬虫, 数据同步, ETL, 报表, 导出, webhook, 支付, 对账, 补单, 回调]
+    typical_budget: [2000, 40000]
+    hours: [8, 80]
+    difficulty: 中低
+    note: 和后端主业最贴。范围清楚时 ROI 最好，注意合规与反爬风险。
+
+  AI应用:
+    keywords: [AI, 大模型, 智能体, agent, RAG, 知识库, 数字人, 微调]
+    typical_budget: [3000, 80000]
+    hours: [16, 200]
+    difficulty: 中
+    note: 2024 后增长快。大量「套壳 ChatGPT」询价贴，要看有没有私有数据和明确验收。
+
+  运维/测试:
+    keywords: [运维, 部署, 服务器, 测试服务, 性能测试, 自动化测试, 安全加固, CI]
+    typical_budget: [1500, 30000]
+    hours: [8, 80]
+    difficulty: 中
+    note: 单量少、竞争弱于小程序。适合顺手接，不宜当主流量。
+
+hard_no_keywords:
+  - 先出demo再谈
+  - 先做一版看看
+  - 参考淘宝
+  - 参考美团
+  - 千万级并发
+  - 不限修改
+  - 源码全套交付后再付款
+  - 加微信详谈预算
+  - 只要学生
+  - 免费试做
